@@ -1,0 +1,26 @@
+on:
+  push:
+    branches:
+      - VeltrixFunding
+  workflow_dispatch:
+jobs:
+  run_pull:
+    name: run pull
+    runs-on: ubuntu-latest
+  
+    steps:
+      - name: executing remote ssh commands using ssh key
+        uses: appleboy/ssh-action@v1.0.0
+        with:
+          host: 162.220.9.214
+          username: ${{ secrets.SSH_USER }}
+          key: ${{ secrets.SSH_KEY_CLIENT }}
+          script: |
+            cd /root/apps/Veltrix/front
+            git fetch
+            git checkout VeltrixFunding
+            git pull
+            npm install
+            npm run build
+            pm2 restart all
+            exit

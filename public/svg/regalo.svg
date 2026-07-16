@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.1" id="svg3108" width="682.66669" height="682.66669" viewBox="0 0 682.66669 682.66669">
+  <defs id="defs3112">
+    <clipPath clipPathUnits="userSpaceOnUse" id="clipPath3122">
+      <path d="M 0,512 H 512 V 0 H 0 Z" id="path3120"/>
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="clipPath3152">
+      <path d="M 0,512 H 512 V 0 H 0 Z" id="path3150"/>
+    </clipPath>
+  </defs>
+  <mask id="custom"><rect id="bg" x="0" y="0" width="100%" height="100%" fill="white"/><g transform="matrix(1.3333333,0,0,-1.3333333,0,682.66667)"/></mask><g mask="url(#custom)"><g id="g3114" transform="matrix(1.3333333,0,0,-1.3333333,0,682.66667)">
+    <g id="g3116">
+      <g id="g3118" clip-path="url(#clipPath3122)">
+        <path d="M 337,275 H 277 V 15 h 60 z" style="fill:none;stroke:#000000;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" id="path3124"/>
+        <g id="g3126" transform="translate(197.791,438.7663)">
+          <path d="M 0,0 V 0 C -15.569,-5.667 -23.597,-22.882 -17.93,-38.451 L 23.112,-151.215 79.494,-130.693 38.451,-17.93 C 32.785,-2.361 15.569,5.667 0,0 Z" style="fill:none;stroke:#000000;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" id="path3128"/>
+        </g>
+        <g id="g3130" transform="translate(428.465,448.232)">
+          <path d="m 0,0 -178.542,-64.984 27.362,-75.175 -56.382,-20.521 -27.361,75.175 -178.542,-64.983 27.361,-75.176 413.465,150.489 z" style="fill:none;stroke:#000000;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" id="path3132"/>
+        </g>
+        <g id="g3134" transform="translate(236.2427,420.8364)">
+          <path d="M 0,0 13.68,-37.588 117.047,0.034 96.525,56.417 C 90.858,71.986 73.643,80.013 58.074,74.346 v 0 C 25.227,62.391 3.648,33.287 -0.401,0.831 -0.285,0.541 -0.107,0.295 0,0 Z" style="fill:none;stroke:#000000;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" id="path3136"/>
+        </g>
+        <g id="g3138" transform="translate(179.8608,400.3152)">
+          <path d="m 0,0 c -0.107,0.295 -0.129,0.597 -0.226,0.893 -23.965,22.261 -59.203,30.685 -92.051,18.73 v 0 c -15.569,-5.667 -23.596,-22.882 -17.93,-38.451 l 20.521,-56.382 103.367,37.622 z" style="fill:none;stroke:#000000;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" id="path3140"/>
+        </g>
+        <g id="g3142" transform="translate(117,249.7343)">
+          <path d="m 0,0 v -234.734 h 380 v 260 H 69.417" style="fill:none;stroke:#000000;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" id="path3144"/>
+        </g>
+      </g>
+    </g>
+    <g id="g3146">
+      <g id="g3148" clip-path="url(#clipPath3152)">
+        <g id="g3154" transform="translate(-155.621,461.5003)">
+          <path d="M 0,0 C -66.483,0 -120.379,-53.895 -120.379,-120.379 -120.379,-53.895 -174.275,0 -240.758,0 -348.005,0 -401.714,-129.665 -325.879,-205.5 l 205.5,-205.501 205.5,205.501 C 160.956,-129.665 107.247,0 0,0 Z" style="fill:none;stroke:#000000;stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" id="path3156"/>
+        </g>
+      </g>
+    </g>
+  </g></g>
+</svg>

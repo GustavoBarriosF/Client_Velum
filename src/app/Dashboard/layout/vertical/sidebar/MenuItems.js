@@ -1,0 +1,197 @@
+import { uniqueId } from "lodash";
+
+import {
+  IconTicket,
+  IconMessage2,
+  IconDashboard,
+  IconPuzzle,
+  IconTrophy,
+  IconChecklist,
+  IconListSearch,
+  IconWallet,
+  IconUsersGroup,
+  IconFolder,
+  IconTag,
+  IconNews,
+  IconUser,
+  IconQrcode,
+  IconGlobe,
+  IconChartSankey,
+  IconPoint,
+} from "@tabler/icons-react";
+
+const Menuitems = [
+  // {
+  //   navlabel: true,
+  //   subheader: "Inicio",
+  // },
+
+  {
+    id: uniqueId(),
+    title: "Escritorio",
+    icon: IconDashboard,
+    href: "/Dashboard",
+    chipColor: "secondary",
+  },
+  // {
+  //   id: uniqueId(),
+  //   title: "Operativa",
+  //   external: true,
+  //   icon: IconChartSankey,
+  //   href: "https://operativa.veltrixfunding.com/",
+  //   chipColor: "error",
+  //   chip: "Nuevo",
+  // },
+  {
+    navlabel: true,
+    subheader: "Evaluacion",
+  },
+  {
+    id: uniqueId(),
+    title: "Mis Desafíos",
+    icon: IconPuzzle,
+    href: "/Dashboard/evaluation/my-challenge/",
+    children: [
+      {
+        id: uniqueId(),
+        title: "Desafios",
+        icon: IconPoint,
+        href: "/Dashboard/evaluation/my-challenge/challenges",
+      },
+      {
+        id: uniqueId(),
+        title: "Desafios Demo",
+        icon: IconPoint,
+        href: "/Dashboard/evaluation/my-challenge/freeTrial",
+        chip: "NUEVO",
+      },
+    ],
+  },
+  {
+    id: uniqueId(),
+    title: "Torneos",
+    icon: IconTrophy,
+    chipColor: "secondary",
+    // href: "#",
+    href: "/Dashboard/evaluation/competitions",
+    // disabled: true,
+  },
+  {
+    id: uniqueId(),
+    title: "Obtener Desafío",
+    icon: IconChecklist,
+    chipColor: "secondary",
+    href: "/Dashboard/evaluation/get-challenge",
+    children: [
+      {
+        id: uniqueId(),
+        title: "Desafios",
+        icon: IconPoint,
+        href: "/Dashboard/evaluation/get-challenge/challenges",
+      },
+      {
+        id: uniqueId(),
+        title: "Desafios Demo",
+        icon: IconPoint,
+        href: "/Dashboard/evaluation/get-challenge/freeTrial",
+        chip: "NUEVO",
+      },
+    ],
+  },
+  {
+    id: uniqueId(),
+    title: "Certificados",
+    icon: IconListSearch,
+    chipColor: "secondary",
+    href: "/Dashboard/evaluation/certificates",
+  },
+  {
+    id: uniqueId(),
+    title: "Mi Billetera",
+    icon: IconWallet,
+    chipColor: "secondary",
+    href: "/Dashboard/evaluation/wallet",
+  },
+  {
+    navlabel: true,
+    subheader: "Afiliados",
+  },
+  {
+    id: uniqueId(),
+    title: "Referidos",
+    icon: IconUsersGroup,
+    chipColor: "secondary",
+    href: "/Dashboard/referrals",
+  },
+  {
+    id: uniqueId(),
+    title: "Recursos",
+    icon: IconFolder,
+    chipColor: "secondary",
+    href: "/Dashboard/referrals/features",
+  },
+  {
+    id: uniqueId(),
+    title: "Cupones",
+    icon: IconTag,
+    chipColor: "secondary",
+    href: "/Dashboard/referrals/coupons",
+  },
+  {
+    navlabel: true,
+    subheader: "Herramientas",
+  },
+
+  {
+    id: uniqueId(),
+    title: "Noticias",
+    icon: IconNews,
+    chipColor: "secondary",
+    // href: "#",
+    href: "/Dashboard/tools/news",
+    // disabled: true,
+  },
+  {
+    id: uniqueId(),
+    title: "Perfil",
+    icon: IconUser,
+    chipColor: "secondary",
+    href: "/Dashboard/tools/profile",
+  },
+  {
+    id: uniqueId(),
+    title: "Autenticador 2FA",
+    icon: IconQrcode,
+    chipColor: "secondary",
+    href: "/Dashboard/tools/authenticator",
+  },
+  {
+    id: uniqueId(),
+    title: "Pagina Web",
+    icon: IconGlobe,
+    chipColor: "secondary",
+    href: "/",
+  },
+  // {
+  //   navlabel: true,
+  //   subheader: "Configuracion",
+  // },
+  // {
+  //   id: uniqueId(),
+  //   title: "Chats",
+  //   icon: IconMessage2,
+  //   href: "#",
+  //   href: "/apps/chats",
+  //   // disabled: true,
+  // },
+  // {
+  //   id: uniqueId(),
+  //   title: "Tickets",
+  //   icon: IconTicket,
+  //   // href: "#",
+  //   href: "/apps/tickets",
+  //   // disabled: true,
+  // },
+];
+
+export default Menuitems;

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(git -C \"E:\\\\proyectos\\\\velum\\\\codigo\\\\velumFond\" log --oneline -20)",
+      "Read(//c/Users/galma/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/be3715e5-0088-419b-8d11-8b0fae617dc5/539cb116-83c0-47e1-95dd-c1a57a811d61/skills/docx/**)",
+      "Bash(python scripts/office/unpack.py \"E:\\\\Veltrix\\\\Documentos\\\\TÉRMINOS Y CONDICIONES GENERALES V6.docx\" \"E:\\\\Veltrix\\\\Documentos\\\\tc_unpacked/\")",
+      "Bash(pandoc --track-changes=all \"E:\\\\Veltrix\\\\Documentos\\\\TÉRMINOS Y CONDICIONES GENERALES V6.docx\" -o \"E:\\\\Veltrix\\\\Documentos\\\\tc_content.md\")",
+      "Read(//e/Veltrix/Documentos/**)",
+      "Bash(xargs grep:*)"
+    ]
+  }
+}
